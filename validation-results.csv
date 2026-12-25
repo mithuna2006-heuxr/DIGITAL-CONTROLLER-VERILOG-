@@ -1,0 +1,17 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"reset=0, enable=0, input_a=0, input_b=0",0,0,PASS,testbench check_case output
+T02,"reset=0, enable=0, input_a=0, input_b=1",0,0,PASS,testbench check_case output
+T03,"reset=0, enable=0, input_a=1, input_b=0",0,0,PASS,testbench check_case output
+T04,"reset=0, enable=0, input_a=1, input_b=1",0,0,PASS,testbench check_case output
+T05,"reset=0, enable=1, input_a=0, input_b=0",0,0,PASS,testbench check_case output
+T06,"reset=0, enable=1, input_a=0, input_b=1",0,0,PASS,testbench check_case output
+T07,"reset=0, enable=1, input_a=1, input_b=0",0,0,PASS,testbench check_case output
+T08,"reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,testbench check_case output
+T09,"reset=1, enable=0, input_a=0, input_b=0",0,0,PASS,testbench check_case output
+T10,"reset=1, enable=0, input_a=0, input_b=1",0,0,PASS,testbench check_case output
+T11,"reset=1, enable=0, input_a=1, input_b=0",0,0,PASS,testbench check_case output
+T12,"reset=1, enable=0, input_a=1, input_b=1",0,0,PASS,testbench check_case output
+T13,"reset=1, enable=1, input_a=0, input_b=0",0,0,PASS,testbench check_case output
+T14,"reset=1, enable=1, input_a=0, input_b=1",0,0,PASS,testbench check_case output
+T15,"reset=1, enable=1, input_a=1, input_b=0",0,0,PASS,testbench check_case output
+T16,"reset=1, enable=1, input_a=1, input_b=1",0,0,PASS,testbench check_case output

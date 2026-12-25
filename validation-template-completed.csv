@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal enabled active input (practice case T08: reset=0, enable=1, a=1, b=1)",1,1,PASS,See validation-results.csv row T08 and simulation_output.txt
+T02,"Disabled controller (practice case T04: reset=0, enable=0, a=1, b=1)",0,0,PASS,See validation-results.csv row T04 and simulation_output.txt
+T03,"Reset asserted / reset-dominant condition (practice case T16: reset=1, enable=1, a=1, b=1)",0,0,PASS,See validation-results.csv row T16 and simulation_output.txt

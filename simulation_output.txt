@@ -1,0 +1,2 @@
+Icarus Verilog (iverilog/vvp) was not installed in the file-generation environment.
+Expected simulation output is documented in expected_simulation_output.txt; run the included testbench locally to reproduce it.
